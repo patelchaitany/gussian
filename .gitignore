@@ -7,5 +7,6 @@ wheels/
 *.egg-info
 .claude
 .python-version
+brain/
 # Virtual environments
 .venv
